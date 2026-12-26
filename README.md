@@ -1,1 +1,1 @@
-# aurora-sw-2
+# aurora-sw
